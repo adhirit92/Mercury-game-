@@ -1,0 +1,6 @@
+{
+  "name": "Perihelion",
+  "description": "Survive Mercury's wild -180°C to 430°C temperature swings, 88/176-day solar cycle, shrinking scarp cliffs, sodium tail venting, polar crater ice, and weak magnetic field.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

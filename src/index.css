@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+:root {
+  --font-display: 'Chakra Petch', sans-serif;
+  --font-body: 'IBM Plex Sans', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+  --color-void: #050608;
+  --color-regolith-dark: #14161a;
+  --color-regolith-mid: #4e4a44;
+  --color-regolith-lit: #bfb2a0;
+  --color-solar-amber: #f59e0b;
+  --color-solar-core: #fff4d2;
+  --color-sodium: #eab308;
+  --color-ice: #38bdf8;
+  --color-mag: #60a5fa;
+  --color-danger: #ef4444;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--color-void);
+  color: #f3f1ec;
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+  touch-action: none;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-stroke {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 2px rgba(5, 6, 8, 0.82);
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.72);
+}
+
+.hud-surface {
+  background: rgba(11, 13, 18, 0.76);
+  border: 1px solid rgba(255, 244, 210, 0.14);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+}
+
+.hud-btn {
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    color 140ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hud-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.hud-btn:active:not(:disabled) {
+  transform: translateY(0px) scale(0.97);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hud-btn {
+    transition: none;
+  }
+}
